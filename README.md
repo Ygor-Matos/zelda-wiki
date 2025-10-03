@@ -8,7 +8,7 @@
 ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white)
 ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
 
-Projeto desenvolvido para a avaliação dos aprendizados da Sprint 2 e 3 do Estágio na empresa Compass UOL, "Zelda: a Link to the Compass" consiste em uma Wiki voltada para os fãs da série de jogos da Nintendo.
+"Zelda: a Link to the Compass" consiste em uma Wiki voltada para os fãs da série de jogos da Nintendo.
 
 Dentro da mesma, o usuário encontrará uma rica fonte de informações sobre cada um dos jogos lançados ao longo do tempo, tendo acesso a informações como nome, capa, descrição, data de lançamento entre outros.
 
@@ -27,11 +27,10 @@ Acesse o [Zelda Wiki Compass](http://zelda-wiki-compass.us-east-1.elasticbeansta
 # 🛠️ Abrir e rodar o projeto
 ### você precisa fazer parte da organização Compass-pb-aws-2024-MAIO-A 
 Siga o passo-a-passo:
-1. abra o GitBash e utilize o comando "git clone  https://github.com/Compass-pb-aws-2024-MAIO-A/sprints-2-3-pb-aws-maio" para clonar o projeto.
-2. utilize o comando "git switch branch-8" e terá acesso a branch que contém o código fonte do projeto.
-3. dentro da pasta do projeto, utilize o comando "npm install" e assim o gerenciador de pacotes baixará todas as dependências necessárias para o funcionamento do projeto.
-4. ainda no terminal, digite "npm run dev" para que o projeto seja inicializado
-5. acesse o link <a>localhost:3000/</a> e divirta-se!
+1. abra o GitBash e utilize o comando "git clone  https://github.com/Ygor-Matos/zelda-wiki" para clonar o projeto.
+2. dentro da pasta do projeto, utilize o comando "npm install" e assim o gerenciador de pacotes baixará todas as dependências necessárias para o funcionamento do projeto.
+3. ainda no terminal, digite "npm run dev" para que o projeto seja inicializado
+4. acesse o link <a>localhost:3000/</a> e divirta-se!
 
 # Autores
 <a href ="https://github.com/NairaMiriam02">Naira Miriam Mineiro de Souza
