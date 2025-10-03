@@ -22,8 +22,6 @@ Dentro da mesma, o usuário encontrará uma rica fonte de informações sobre ca
 - `Visualizar um jogo específico`: ao selecionar um jogo específico, o usuário terá acesso as informações detalhadas do mesmo.
 - `Procurar um jogo`: através de um campo de pesquisa e Utilizando uma palavra chave, o usuário poderá procurar por um jogo específico.
 
-# 📁 Acesso ao projeto
-Acesse o [Zelda Wiki Compass](http://zelda-wiki-compass.us-east-1.elasticbeanstalk.com) para mais informações sobre o universo do Zelda.
 # 🛠️ Abrir e rodar o projeto
 ### você precisa fazer parte da organização Compass-pb-aws-2024-MAIO-A 
 Siga o passo-a-passo:
